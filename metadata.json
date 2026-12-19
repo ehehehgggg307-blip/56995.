@@ -1,0 +1,6 @@
+{
+  "name": "56995",
+  "description": "منصة 56995 لإدارة القنوات العشر، حسابات الأدمن بكلمة سر من 12 كلمة، المهام المجدولة، التذكير المالي، المحادثات الفورية، وسجل الحركات الكامل.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
